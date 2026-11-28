@@ -3,7 +3,7 @@ class TV:
         self.volume = 0
 
     def turn_on(self):
-        print('Yoqildi')
+        print('Ovoz yoqildi')
 
     def turn_off(self):
         print('O‘chirildi')
